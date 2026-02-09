@@ -1,0 +1,10 @@
+{
+  "name": "cc-ar",
+  "description": "Agent Resources for Claude Code",
+  "version": "0.1.0",
+  "author": {
+    "name": "Danny Coates"
+  },
+  "repository": "https://github.com/dannycoates/cc-ar",
+  "license": "MIT"
+}
