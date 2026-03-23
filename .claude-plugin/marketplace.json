@@ -8,7 +8,7 @@
     {
       "name": "cc-ar",
       "description": "Agent Resources for Claude Code",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "./",
       "author": {
         "name": "Danny Coates"
